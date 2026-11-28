@@ -40,3 +40,18 @@ jobs:
           assert re.search(r'2026\s*年\s*04\s*月\s*23\s*日\s*09\s*时\s*00\s*分', sample)
           print('Known tobacco sample: C202601BA2001716343480; open tender; bid deadline 2026-04-23 09:00')
           PY
+      - name: Compare public DNS responses
+        if: always()
+        run: |
+          for resolver in default 1.1.1.1 8.8.8.8 223.5.5.5; do
+            server=()
+            if [ "$resolver" != default ]; then server=("@$resolver"); fi
+            for query in 'cgjy.tobacco.com.cn A' 'tobacco.com.cn NS' 'www.cntcitc.com.cn A'; do
+              echo "=== $resolver $query ==="
+              dig "${server[@]}" +time=2 +tries=1 +noall +comments +answer +authority $query || true
+            done
+          done
+          for host in cgjy.tobacco.com.cn www.cntcitc.com.cn; do
+            echo "=== Google HTTPS DNS $host ==="
+            curl -fsS --max-time 8 "https://dns.google/resolve?name=$host&type=A" | jq -c '{Status,Answer,Comment,Authority}' || true
+          done
