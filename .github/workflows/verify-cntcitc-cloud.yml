@@ -55,3 +55,20 @@ jobs:
             echo "=== Google HTTPS DNS $host ==="
             curl -fsS --max-time 8 "https://dns.google/resolve?name=$host&type=A" | jq -c '{Status,Answer,Comment,Authority}' || true
           done
+      - name: Check HTTPS after successful public DNS lookup
+        if: always()
+        run: |
+          host=cgjy.tobacco.com.cn
+          addresses=$(dig @223.5.5.5 +time=4 +tries=2 +short "$host" A | grep -E '^[0-9.]+$' || true)
+          if [ -z "$addresses" ]; then echo "No usable A record"; exit 1; fi
+          for address in $addresses; do
+            (
+              body=$(mktemp)
+              echo "Testing HTTPS on $address"
+              if curl -sS --connect-timeout 7 --max-time 12 --resolve "$host:443:$address" -o "$body" -w "$address status=%{http_code} bytes=%{size_download} tls=%{ssl_verify_result}\n" "https://$host/search.jspx?q=%E5%88%87%E4%B8%9D"; then
+                echo "$address detail_link_count=$(grep -Eo '/[a-z]+/[0-9]+\.jhtml' "$body" | sort -u | wc -l)"
+              fi
+              rm -f "$body"
+            ) &
+          done
+          wait
