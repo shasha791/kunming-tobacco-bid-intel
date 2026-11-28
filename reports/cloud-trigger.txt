@@ -1,0 +1,3 @@
+2026-11-28 云端复核触发文件。
+用途：逐站验收后再次运行同一条 GitHub Actions 发布流程，验证已入库公告未丢失且未重复。
+本文件每次变更都会触发 daily.yml（push path: reports/cloud-trigger.txt）。

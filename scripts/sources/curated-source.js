@@ -35,6 +35,7 @@ function createCuratedSource() {
       return {
         items,
         stats: {
+          candidateCount: items.length,
           note: items.length ? "人工核验补录：原文可打开且与线上站点核对不重复" : "补录清单为空",
           coverageNote: items.length ? "" : "补录清单为空"
         }

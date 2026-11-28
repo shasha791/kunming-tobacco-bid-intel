@@ -28,7 +28,7 @@ function createYnGgzySource(options = {}) {
 
   async function collect() {
     const items = [];
-    const stats = { listPageCount: 0, detailAttemptCount: 0, filteredNoise: 0 };
+    const stats = { listPageCount: 0, candidateCount: 0, detailAttemptCount: 0, filteredNoise: 0 };
     const endpoints = cfg.endpoints || [];
     for (const endpoint of endpoints) {
       for (let page = 1; page <= (cfg.maxPagesPerEndpoint || 2); page += 1) {
@@ -41,6 +41,7 @@ function createYnGgzySource(options = {}) {
         if (!result.ok || result.json?.code !== "1") break;
         stats.listPageCount += 1;
         const rows = result.json?.value?.list || [];
+        stats.candidateCount += rows.length;
         if (!rows.length) break;
         for (const row of rows) {
           const title = readText(row.bulletintitle);

@@ -75,7 +75,7 @@ function createCgjySource(options = {}) {
 
   async function collect() {
     const items = [];
-    const stats = { listPageCount: 0, detailAttemptCount: 0, failedKeywords: [] };
+    const stats = { listPageCount: 0, candidateCount: 0, detailAttemptCount: 0, failedKeywords: [] };
     const searchWords = [
       ...(KEYWORDS.userSupplied || []),
       ...KEYWORDS.tobaccoCore.slice(0, 3),
@@ -96,6 +96,7 @@ function createCgjySource(options = {}) {
         }
         stats.listPageCount += 1;
         const parsed = parseSearchList(list.text, cfg.urls.home).slice(0, 30);
+        stats.candidateCount += parsed.length;
         if (!parsed.length) break;
         for (const p of parsed.slice(0, cfg.maxDetails ? Math.ceil(cfg.maxDetails / searchWords.length) : 15)) {
           stats.detailAttemptCount += 1;

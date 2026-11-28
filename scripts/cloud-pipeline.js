@@ -229,7 +229,8 @@ async function main() {
       candidateCount: s.stats?.candidateCount ?? s.stats?.listRows ?? null,
       filteredCount: s.count,
       stats: s.stats || {},
-      db: upsert?.bySource?.[s.sourceId] || null
+      // 补录来源沿用中烟 sourceId 入库（历史设计），统计时回指 cgjy，避免误报为零入库。
+      db: upsert?.bySource?.[s.sourceId] || (s.sourceId === "cgjy-curated" ? upsert?.bySource?.cgjy || null : null)
     })) : [],
     sourceSummary: src,
     counts: { ...counts, bySource: upsert?.bySource || {} },
