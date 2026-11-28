@@ -29,6 +29,7 @@
       "maxKeywords": 8,
       "maxPagesPerKeyword": 2,
       "maxDetails": 40,
+      "cloudSchedule": { "enabled": true, "workflow": "daily.yml", "mode": "WorkBuddy采集直发 + 云端低频复核" },
       "note": "业务核心来源。搜索'切丝机'命中68条；详情页服务端渲染可直接解析正文。"
     },
     {
@@ -60,6 +61,7 @@
       "maxPagesPerEndpoint": 2,
       "pageSize": 30,
       "maxDetails": 30,
+      "cloudSchedule": { "enabled": true, "workflow": "daily.yml" },
       "note": "技术补充来源。综合平台烟草机械占比低，必须用业务规则过滤，禁止用大量无关信息替代烟草机械商机。"
     },
     {
@@ -183,7 +185,36 @@
       "enabled": true,
       "collectionStatus": "已接入·已实测可用",
       "lastVerifiedAt": "2026-11-20",
+      "cloudSchedule": { "enabled": true, "workflow": "daily.yml" },
       "note": "实测栏目分页稳定（每页8条详情链接）、详情页正文可解析。但 /cms/search.json 当前返回 Hugo 模板源文件而非 JSON，全量关键词检索不可用；改用栏目分页覆盖近期公告（每栏目最多12页），不覆盖全量历史。若近期无烟草机械公告则如实显示零结果。"
+    },
+    {
+      "sourceId": "cntcitc",
+      "sourceName": "中招国际招标有限公司",
+      "sourceType": "official",
+      "industry": "综合（含烟草工业/烟机采购）",
+      "region": "全国",
+      "urls": {
+        "home": "https://www.cntcitc.com.cn/",
+        "search": "https://www.cntcitc.com.cn/search.html",
+        "detail": "https://www.cntcitc.com.cn/more.html?chanType=3&chanId={chanId}&contentId={contentId}"
+      },
+      "listCapability": true,
+      "detailCapability": true,
+      "pagination": "POST currentPage，搜索页可见总条数与页数；实测关键词'烟机'17条/'制丝'10条",
+      "attachmentAccess": "招标文件获取需登录中烟电子采购平台且需CA，不伪造下载成功；仅保留公开原文链接",
+      "businessPriority": 1,
+      "technicalPriority": 1,
+      "adapter": "cntcitc-source",
+      "enabled": true,
+      "collectionStatus": "已接入·GitHub 云端列表与详情实测可读（2026-11-28）",
+      "lastVerifiedAt": "2026-11-28",
+      "searchKeywords": ["烟机", "烟草机械", "制丝", "切丝机", "切梗机", "烟机设备"],
+      "maxKeywords": 6,
+      "maxPagesPerKeyword": 2,
+      "maxDetails": 40,
+      "cloudSchedule": { "enabled": true, "workflow": "daily.yml", "verifiedRun": "https://github.com/shasha791/kunming-tobacco-bid-intel/actions/runs/46151931400" },
+      "note": "使用官网公开搜索表单（POST /search.html）与公开详情页；不登录、不绕验证码。详情页正文位于 div.WordSection1，项目编号、标段、截止时间从正文提取。"
     },
     {
       "sourceId": "bidcenter",
@@ -202,7 +233,8 @@
       "enabled": false,
       "collectionStatus": "受限·未接入",
       "lastVerifiedAt": "2026-11-20",
-      "failureReason": "电脑版列表页跳转人机验证（shuju.bidcenter.com.cn/HumanMachineVerification.shtml）。2026-11-20 复查：robots 仅禁 /help/、/BuserCenter/、/JsonHandler/；移动端 m.bidcenter.com.cn 首页可公开访问，但 /newslist-1-1.html 列表仍触发人机验证。",
+      "failureReason": "电脑版列表页跳转人机验证（shuju.bidcenter.com.cn/HumanMachineVerification.shtml）。2026-11-20 复查：robots 仅禁 /help/、/BuserCenter/、/JsonHandler/；移动端 m.bidcenter.com.cn 首页可公开访问，但 /newslist-1-1.html 列表仍触发人机验证。2026-11-28 云端复核结论不变。",
+      "authorizationRequired": "采招网数据服务（shuju.bidcenter.com.cn/shuju/api-apply.html）企业授权接口或账号；不接受验证码绕过。",
       "note": "商业聚合平台；不绕过验证码，如需使用需平台方授权接口。"
     },
     {
@@ -222,7 +254,8 @@
       "enabled": false,
       "collectionStatus": "待核验检索接口·未接入",
       "lastVerifiedAt": "2026-11-20",
-      "failureReason": "公告子站 bulletin.cebpubservice.com 可达，但其 robots.txt 明确 'Disallow: /'（禁止所有抓取）；检索还需 bidSearch() JS + tripledes 加密参数。按 robots 合规要求停止该子站采集尝试，不绕过。",
+      "failureReason": "公告子站 bulletin.cebpubservice.com 可达，但其 robots.txt 明确 'Disallow: /'（禁止所有抓取）；检索还需 bidSearch() JS + tripledes 加密参数。按 robots 合规要求停止该子站采集尝试，不绕过。2026-11-28 云端复核结论不变。",
+      "authorizationRequired": "平台方书面授权或官方数据接口（connect.cebpubservice.com 等），并明确允许自动化访问；当前 robots 禁止抓取，不能仅凭技术可达启用。",
       "note": "与原 cebpubservice.cn 证书问题不同；本次为 .com 域名可达。robots 明确禁止，非技术失败。"
     },
     {
@@ -242,6 +275,7 @@
       "enabled": true,
       "collectionStatus": "已接入·移动端公开页面（正文部分脱敏）",
       "lastVerifiedAt": "2026-11-21",
+      "cloudSchedule": { "enabled": true, "workflow": "daily.yml" },
       "note": "电脑版有 WAF 不破解；改用官方公开的移动端列表与详情，逐页扫描+标题关键词/烟草语境过滤，低频限速。详情正文有部分脱敏，标题/地区/日期/行业为真实字段；无关键词检索接口，覆盖有限，零结果时标注覆盖范围而非平台无公告。"
     },
     {
@@ -261,6 +295,7 @@
       "enabled": true,
       "collectionStatus": "已接入·人工核验补录（原文可打开）",
       "lastVerifiedAt": "2026-11-26",
+      "cloudSchedule": { "enabled": true, "workflow": "daily.yml" },
       "note": "仅为避免已核验真实公告被云端旧库覆盖而设；清单内每条均核对中烟原文链接、项目编号、发布日期与截止时间。不做演示数据，不绕过访问控制。与在线采集同一入库/发布流程，重复运行幂等。"
     },
     {
@@ -280,7 +315,8 @@
       "enabled": false,
       "collectionStatus": "受限·未接入",
       "lastVerifiedAt": "2026-11-20",
-      "failureReason": "公告列表页 /zbgg/index.jhtml 与详情直链（如 /zhwzb/900690.jhtml）均返回 JS cookie 挑战（arg1 + setCookie）；robots.txt 与 sitemap.xml 均404。2026-11-20 复查结论不变，属访问控制，不绕过。",
+      "failureReason": "公告列表页 /zbgg/index.jhtml 与详情直链（如 /zhwzb/900690.jhtml）均返回 JS cookie 挑战（arg1 + setCookie）；robots.txt 与 sitemap.xml 均404。2026-11-20 与 2026-11-28 复查结论不变，属访问控制，不绕过。",
+      "authorizationRequired": "中招联合平台方授权接口或白名单访问权限；当前 JS cookie 挑战属于访问控制，不模拟浏览器挑战。",
       "note": "如需接入需平台方授权或稳定公开接口。"
     }
   ],

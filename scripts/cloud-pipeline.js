@@ -219,9 +219,20 @@ async function main() {
     startedBeijing: bjText(startedAt.toISOString()),
     finishedBeijing: bjText(finishedAt.toISOString()),
     nextScheduled: nextSchedule(finishedAt),
-    sources: collection ? collection.statuses.map((s) => ({ sourceId: s.sourceId, sourceName: s.sourceName, status: s.status, count: s.count, error: s.error || s.message || "" })) : [],
+    sources: collection ? collection.statuses.map((s) => ({
+      sourceId: s.sourceId,
+      sourceName: s.sourceName,
+      status: s.status,
+      count: s.count,
+      error: s.error || s.message || "",
+      // 采集侧统计（候选/筛选后）与入库侧统计（新增/合并）分开，避免互相替代。
+      candidateCount: s.stats?.candidateCount ?? s.stats?.listRows ?? null,
+      filteredCount: s.count,
+      stats: s.stats || {},
+      db: upsert?.bySource?.[s.sourceId] || null
+    })) : [],
     sourceSummary: src,
-    counts,
+    counts: { ...counts, bySource: upsert?.bySource || {} },
     // 五个结果分别记录，禁止互相替代：
     // collectResult=来源采集；saveResult=SQLite保存；buildResult=本地_site构建；
     // deployResult=云端部署（仅 workflow 推送成功后回写）；verifyResult=线上访问核验

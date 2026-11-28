@@ -5,7 +5,14 @@ name: Daily Tobacco Bid Intelligence
 on:
   push:
     branches: [main]
-    paths: [data/curated-notices.json]
+    paths:
+      - data/curated-notices.json
+      - config/sources.json
+      - config/keywords.json
+      - scripts/**
+      - lib/**
+      - .github/workflows/daily.yml
+      - reports/cloud-trigger.txt   # 逐站验收用：变更此文件即可触发一次完整复核
   workflow_dispatch:
   schedule:
     - cron: "35 19 * * *"   # 北京时间 03:35（次日）

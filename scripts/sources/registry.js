@@ -4,13 +4,15 @@ const { createYnGgzySource } = require("./yn-ggzy-source");
 const { createChengezhaoSource } = require("./chengezhao-source");
 const { createChinabiddingSource } = require("./chinabidding-source");
 const { createCuratedSource } = require("./curated-source");
+const { createCntcitcSource } = require("./cntcitc-source");
 
 const factories = {
   "cgjy-source": createCgjySource,
   "yn-ggzy-source": createYnGgzySource,
   "chengezhao-source": createChengezhaoSource,
   "chinabidding-source": createChinabiddingSource,
-  "curated-source": createCuratedSource
+  "curated-source": createCuratedSource,
+  "cntcitc-source": createCntcitcSource
 };
 
 async function collectOne(source, options = {}) {
@@ -53,8 +55,11 @@ async function collectEnabled(options = {}) {
   // 不传时保持原行为（全部启用来源），不影响既有工作流。
   const onlyIds = String(options.sourceIds || process.env.COLLECT_SOURCE_IDS || "")
     .split(",").map((s) => s.trim()).filter(Boolean);
+  // cloudSchedule.enabled=false 的来源即使 adapter 存在也不进入云端定时流水线；
+  // 可为逐站验收/逐站启用提供明确开关。命令行 onlyIds 只做单站复核，不绕过该开关。
   const sourceConfigs = require("../../config/sources.json").sources.filter((s) =>
-    s.enabled && s.adapter && (!onlyIds.length || onlyIds.includes(s.sourceId)));
+    s.enabled && s.adapter && s.cloudSchedule?.enabled !== false &&
+    (!onlyIds.length || onlyIds.includes(s.sourceId)));
   const notices = [];
   const statuses = [];
   for (const config of sourceConfigs) {
