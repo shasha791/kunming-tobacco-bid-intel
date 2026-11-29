@@ -5,17 +5,17 @@
   "deployed": true,
   "executionEnv": "github-actions",
   "noExternalSend": true,
-  "runId": "46228514905",
+  "runId": "46229394426",
   "trigger": "手动",
   "triggeredSchedule": "",
   "plannedBeijing": {
     "primary": "03:35",
     "fallback": "06:35"
   },
-  "startedAt": "2026-11-29T05:17:46.586Z",
-  "finishedAt": "2026-11-29T05:28:40.876Z",
-  "startedBeijing": "2026年11月29日 13:17",
-  "finishedBeijing": "2026年11月29日 13:28",
+  "startedAt": "2026-11-29T05:30:04.356Z",
+  "finishedAt": "2026-11-29T05:40:53.491Z",
+  "startedBeijing": "2026年11月29日 13:30",
+  "finishedBeijing": "2026年11月29日 13:40",
   "nextScheduled": {
     "iso": "2026-11-29T19:35:00.000Z",
     "beijing": "2026年11月30日 03:35",
@@ -123,10 +123,10 @@
         "filteredCount": 5
       },
       "db": {
-        "inserted": 2,
+        "inserted": 0,
         "updated": 0,
-        "duplicate": 3,
-        "mergedSources": 3
+        "duplicate": 5,
+        "mergedSources": 4
       }
     },
     {
@@ -200,19 +200,19 @@
   "counts": {
     "fetched": 58,
     "excluded": 23,
-    "duplicate": 56,
-    "inserted": 2,
+    "duplicate": 58,
+    "inserted": 0,
     "updated": 0,
-    "mergedSources": 13,
+    "mergedSources": 14,
     "notices": 70,
     "projects": 70,
-    "compactedRows": 68,
+    "compactedRows": 43,
     "bySource": {
       "chengezhao": {
-        "inserted": 2,
+        "inserted": 0,
         "updated": 0,
-        "duplicate": 3,
-        "mergedSources": 3
+        "duplicate": 5,
+        "mergedSources": 4
       },
       "cntcitc": {
         "inserted": 0,
@@ -233,8 +233,8 @@
   "buildResult": "success",
   "deployResult": "pending-deploy",
   "verifyResult": "not-verified",
-  "dataSavedAt": "2026-11-29T05:28:40.876Z",
-  "lastSuccessCollectedAt": "2026-11-29T05:28:40.876Z",
+  "dataSavedAt": "2026-11-29T05:40:53.491Z",
+  "lastSuccessCollectedAt": "2026-11-29T05:40:53.491Z",
   "lastDeployedAt": null,
   "lastDeployedRunId": null,
   "lastPublishedDataAt": null,
@@ -242,7 +242,7 @@
     "before": {
       "exists": true,
       "integrity": "ok",
-      "notices": 68
+      "notices": 70
     },
     "after": {
       "exists": true,
