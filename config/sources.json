@@ -56,13 +56,15 @@
       "technicalPriority": 1,
       "adapter": "yn-ggzy-source",
       "enabled": true,
-      "collectionStatus": "已接入·已实测可用（行业噪声需规则过滤）",
-      "lastVerifiedAt": "2026-11-18",
+      "collectionStatus": "已接入·2026-11-29 增加 title 关键词定向检索",
+      "lastVerifiedAt": "2026-11-29",
+      "searchKeywords": ["烟草", "卷烟", "烟机", "制丝", "切丝机"],
+      "maxKeywords": 5,
       "maxPagesPerEndpoint": 2,
       "pageSize": 30,
       "maxDetails": 30,
       "cloudSchedule": { "enabled": true, "workflow": "daily.yml" },
-      "note": "技术补充来源。综合平台烟草机械占比低，必须用业务规则过滤，禁止用大量无关信息替代烟草机械商机。"
+      "note": "技术补充来源。实测列表接口支持 title 参数；先按烟草机械词定向检索，无命中再回退最新列表。综合平台行业噪声大，必须用烟草语境+设备语境双重过滤。"
     },
     {
       "sourceId": "ccgp",
@@ -177,16 +179,16 @@
       },
       "listCapability": true,
       "detailCapability": true,
-      "pagination": "搜索索引 JSON 全量（14159 条），按关键词本地过滤",
+      "pagination": "优先 /cms/search.json 全量 JSON（约 1.42 万条）按标题过滤；不可用时回退栏目分页（每栏目最多12页）",
       "attachmentAccess": "招标文件获取需注册/登录，不伪造下载成功",
       "businessPriority": 2,
       "technicalPriority": 2,
       "adapter": "chengezhao-source",
       "enabled": true,
-      "collectionStatus": "已接入·已实测可用",
-      "lastVerifiedAt": "2026-11-20",
+      "collectionStatus": "已接入·2026-11-29 全量索引恢复可用并已命中真实烟机公告",
+      "lastVerifiedAt": "2026-11-29",
       "cloudSchedule": { "enabled": true, "workflow": "daily.yml" },
-      "note": "实测栏目分页稳定（每页8条详情链接）、详情页正文可解析。但 /cms/search.json 当前返回 Hugo 模板源文件而非 JSON，全量关键词检索不可用；改用栏目分页覆盖近期公告（每栏目最多12页），不覆盖全量历史。若近期无烟草机械公告则如实显示零结果。"
+      "note": "2026-11-29 复核 /cms/search.json 恢复为可解析 JSON 数组，已用烟草语境+设备语境从中召回广州卷烟厂切梗机/切丝机改造等真实公告并抓详情入库；索引不可用时保留栏目分页回退。"
     },
     {
       "sourceId": "cntcitc",
