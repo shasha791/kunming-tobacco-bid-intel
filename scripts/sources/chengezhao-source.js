@@ -86,7 +86,6 @@ function createChengezhaoSource(options = {}) {
       publishDate: meta.publishDate || row.publishDate || "未披露",
       fullText: body || row.title,
       bodyText: body,
-      pageText: stripHtml(detail.text),
       content: (body || row.title).slice(0, 2000),
       noticeType: row.noticeType || "项目公告",
       collectorKeyword: keyword,

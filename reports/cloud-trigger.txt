@@ -1,3 +1,3 @@
-2026-11-29 来源扩展验收触发文件。
-用途：诚E招全量公开索引入库 + 云南公共资源 title 关键词检索接入后，运行同一条 GitHub Actions 发布流程并验证去重。
+2026-11-29 来源扩展验收重跑触发文件。
+用途：首次扩展运行因 notices.sqlite 超过 GitHub 100MB 单文件上限失败；已加入持久库压缩与正文截断，重跑并验证诚E招真实入库、去重和发布。
 本文件每次变更都会触发 daily.yml（push path: reports/cloud-trigger.txt）。

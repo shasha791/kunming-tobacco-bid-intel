@@ -78,6 +78,7 @@ async function main() {
   let result = { status: "success", runId, trigger };
   let collection = null;
   let upsert = null;
+  let compaction = null;
   let counts = emptyCounts();
   let errorMessage = "";
 
@@ -108,6 +109,8 @@ async function main() {
       for (const n of assigned.notices) n.ownerId = n.assignment?.primary?.personId || "";
       const store = new Store(DB);
       upsert = store.upsertMany(assigned.notices);
+      // 保存前压缩持久库：去掉分类用的整页 HTML，截断超长正文，避免 GitHub 单文件 100MB 限制。
+      compaction = store.compact();
       const stored = store.listNotices();
       const preview = buildPreview(stored, store);
       const enriched = stored.map((n) => ({ ...n, timeline: store.getTimeline(n.projectKey || n.id) }));
@@ -188,7 +191,8 @@ async function main() {
         updated: upsert.updated,   // 仅业务字段真实变化（store 以 businessSignature 判定）
         mergedSources: upsert.mergedSources,
         notices: enriched.length,
-        projects: appData.counts.projectCount
+        projects: appData.counts.projectCount,
+        compactedRows: compaction?.changed || 0
       };
       const src = countSources(collection.statuses);
       if (src.failed > 0 && src.success + src.empty > 0) result.status = "partial";

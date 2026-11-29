@@ -61,7 +61,6 @@ function parseDetail(html) {
     titleFromPage: title,
     publishDate: date,
     bodyText,
-    pageText: stripHtml(html),
     extractionStatus: bodyText ? "成功" : "提取待核实"
   };
 }
@@ -135,7 +134,6 @@ function createCntcitcSource(options = {}) {
             publishDate: d.publishDate || row.publishDate,
             fullText: bodyText,
             bodyText: d.bodyText,
-            pageText: d.pageText,
             content: bodyText.slice(0, 2000),
             noticeType: row.typeLabel,
             collectorKeyword: keyword,
