@@ -5,17 +5,17 @@
   "deployed": true,
   "executionEnv": "github-actions",
   "noExternalSend": true,
-  "runId": "46219090957",
-  "trigger": "定时",
-  "triggeredSchedule": "35 22 * * *",
+  "runId": "46228514905",
+  "trigger": "手动",
+  "triggeredSchedule": "",
   "plannedBeijing": {
     "primary": "03:35",
     "fallback": "06:35"
   },
-  "startedAt": "2026-11-29T03:09:57.984Z",
-  "finishedAt": "2026-11-29T03:21:55.167Z",
-  "startedBeijing": "2026年11月29日 11:09",
-  "finishedBeijing": "2026年11月29日 11:21",
+  "startedAt": "2026-11-29T05:17:46.586Z",
+  "finishedAt": "2026-11-29T05:28:40.876Z",
+  "startedBeijing": "2026年11月29日 13:17",
+  "finishedBeijing": "2026年11月29日 13:28",
   "nextScheduled": {
     "iso": "2026-11-29T19:35:00.000Z",
     "beijing": "2026年11月30日 03:35",
@@ -89,34 +89,45 @@
       "sourceName": "云南省公共资源交易信息网",
       "status": "成功但零结果",
       "count": 0,
-      "error": "",
+      "error": "关键词检索与最新列表范围内未命中烟草机械设备类公告；非'平台无公告'。",
       "candidateCount": 0,
       "filteredCount": 0,
       "stats": {
-        "listPageCount": 0,
+        "keywordCount": 5,
+        "keywordRows": 0,
         "candidateCount": 0,
+        "listPageCount": 0,
         "detailAttemptCount": 0,
-        "filteredNoise": 0
+        "filteredNoise": 0,
+        "coverageNote": "关键词检索与最新列表范围内未命中烟草机械设备类公告；非'平台无公告'。"
       },
       "db": null
     },
     {
       "sourceId": "chengezhao",
       "sourceName": "诚E招电子采购交易平台",
-      "status": "成功但零结果",
-      "count": 0,
-      "error": "栏目分页当前覆盖范围内未命中关键词；全量检索接口 /cms/search.json 返回模板不可解析，非'平台无公告'。",
-      "candidateCount": 384,
-      "filteredCount": 0,
+      "status": "成功且有结果",
+      "count": 5,
+      "error": "",
+      "candidateCount": 14192,
+      "filteredCount": 5,
       "stats": {
-        "categoryPages": 48,
-        "listRows": 384,
-        "detailAttempts": 0,
-        "bodyExtracted": 0,
+        "indexRows": 14192,
+        "indexFiltered": 5,
+        "categoryPages": 0,
+        "listRows": 0,
+        "detailAttempts": 5,
+        "bodyExtracted": 5,
         "failedCategories": [],
-        "coverageNote": "栏目分页当前覆盖范围内未命中关键词；全量检索接口 /cms/search.json 返回模板不可解析，非'平台无公告'。"
+        "candidateCount": 14192,
+        "filteredCount": 5
       },
-      "db": null
+      "db": {
+        "inserted": 2,
+        "updated": 0,
+        "duplicate": 3,
+        "mergedSources": 3
+      }
     },
     {
       "sourceId": "cntcitc",
@@ -182,20 +193,27 @@
     }
   ],
   "sourceSummary": {
-    "success": 2,
-    "empty": 4,
+    "success": 3,
+    "empty": 3,
     "failed": 0
   },
   "counts": {
-    "fetched": 53,
-    "excluded": 22,
-    "duplicate": 53,
-    "inserted": 0,
+    "fetched": 58,
+    "excluded": 23,
+    "duplicate": 56,
+    "inserted": 2,
     "updated": 0,
-    "mergedSources": 10,
-    "notices": 68,
-    "projects": 68,
+    "mergedSources": 13,
+    "notices": 70,
+    "projects": 70,
+    "compactedRows": 68,
     "bySource": {
+      "chengezhao": {
+        "inserted": 2,
+        "updated": 0,
+        "duplicate": 3,
+        "mergedSources": 3
+      },
       "cntcitc": {
         "inserted": 0,
         "updated": 0,
@@ -215,8 +233,8 @@
   "buildResult": "success",
   "deployResult": "pending-deploy",
   "verifyResult": "not-verified",
-  "dataSavedAt": "2026-11-29T03:21:55.167Z",
-  "lastSuccessCollectedAt": "2026-11-29T03:21:55.167Z",
+  "dataSavedAt": "2026-11-29T05:28:40.876Z",
+  "lastSuccessCollectedAt": "2026-11-29T05:28:40.876Z",
   "lastDeployedAt": null,
   "lastDeployedRunId": null,
   "lastPublishedDataAt": null,
@@ -229,7 +247,7 @@
     "after": {
       "exists": true,
       "integrity": "ok",
-      "notices": 68
+      "notices": 70
     }
   },
   "initializedFirstRun": false,
