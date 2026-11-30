@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-27T09:32:05.308Z",
+  "generatedAt": "2026-11-30T01:12:56.249Z",
   "note": "人工核验补录：仅收录中烟电子采购平台公开原文可打开的真实公告；不伪造字段。每次流水线运行与在线来源合并去重入库。",
   "notices": [
     {
@@ -213,6 +213,21 @@
         "reason": "WorkBuddy 自动采集批次（原文可核对）",
         "sourceBatch": "cgjy-2026-11-27T09-24-24-389Z.json",
         "verifiedAt": "2026-11-27T09:24:40.336Z",
+        "fieldsFromOriginal": true
+      }
+    },
+    {
+      "title": "秦皇岛烟草机械有限责任公司筒体清扫装置-公开招标公告",
+      "detailUrl": "https://cgjy.tobacco.com.cn/zchwzb/97167.jhtml",
+      "publishDate": "2026-11-30 08:29:45",
+      "noticeType": "货物招标",
+      "bodyText": "项目编号：B202601BA2002663845153\n采购人：秦皇岛烟草机械有限责任公司\n获取时间：2026-12-06 17:00\n递交截止时间：2026-12-21 09:00\n开标时间：2026-12-21 09:00",
+      "summary": "公告关键词：制丝、中烟、烟草机械、制丝线、设备、机械、装置",
+      "verification": "workbuddy-public",
+      "curation": {
+        "reason": "WorkBuddy 自动采集批次（原文可核对）",
+        "sourceBatch": "cgjy-2026-11-30T01-12-49-947Z.json",
+        "verifiedAt": "2026-11-30T01:12:56.248Z",
         "fieldsFromOriginal": true
       }
     }
