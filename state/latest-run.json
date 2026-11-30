@@ -5,17 +5,17 @@
   "deployed": true,
   "executionEnv": "github-actions",
   "noExternalSend": true,
-  "runId": "46335678372",
+  "runId": "46348337409",
   "trigger": "定时",
-  "triggeredSchedule": "35 19 * * *",
+  "triggeredSchedule": "35 22 * * *",
   "plannedBeijing": {
     "primary": "03:35",
     "fallback": "06:35"
   },
-  "startedAt": "2026-11-30T01:34:35.835Z",
-  "finishedAt": "2026-11-30T01:45:26.452Z",
-  "startedBeijing": "2026年11月30日 09:34",
-  "finishedBeijing": "2026年11月30日 09:45",
+  "startedAt": "2026-11-30T03:38:38.730Z",
+  "finishedAt": "2026-11-30T03:49:37.380Z",
+  "startedBeijing": "2026年11月30日 11:38",
+  "finishedBeijing": "2026年11月30日 11:49",
   "nextScheduled": {
     "iso": "2026-11-30T19:35:00.000Z",
     "beijing": "2026年12月1日 03:35",
@@ -81,7 +81,7 @@
         "inserted": 0,
         "updated": 0,
         "duplicate": 14,
-        "mergedSources": 1
+        "mergedSources": 0
       }
     },
     {
@@ -109,17 +109,17 @@
       "status": "成功且有结果",
       "count": 5,
       "error": "",
-      "candidateCount": 14124,
+      "candidateCount": 14139,
       "filteredCount": 5,
       "stats": {
-        "indexRows": 14124,
+        "indexRows": 14139,
         "indexFiltered": 5,
         "categoryPages": 0,
         "listRows": 0,
         "detailAttempts": 5,
         "bodyExtracted": 5,
         "failedCategories": [],
-        "candidateCount": 14124,
+        "candidateCount": 14139,
         "filteredCount": 5
       },
       "db": {
@@ -188,7 +188,7 @@
         "inserted": 0,
         "updated": 0,
         "duplicate": 14,
-        "mergedSources": 1
+        "mergedSources": 0
       }
     }
   ],
@@ -203,7 +203,7 @@
     "duplicate": 59,
     "inserted": 0,
     "updated": 0,
-    "mergedSources": 13,
+    "mergedSources": 12,
     "notices": 71,
     "projects": 71,
     "compactedRows": 44,
@@ -224,7 +224,7 @@
         "inserted": 0,
         "updated": 0,
         "duplicate": 14,
-        "mergedSources": 1
+        "mergedSources": 0
       }
     }
   },
@@ -233,8 +233,8 @@
   "buildResult": "success",
   "deployResult": "pending-deploy",
   "verifyResult": "not-verified",
-  "dataSavedAt": "2026-11-30T01:45:26.452Z",
-  "lastSuccessCollectedAt": "2026-11-30T01:45:26.452Z",
+  "dataSavedAt": "2026-11-30T03:49:37.380Z",
+  "lastSuccessCollectedAt": "2026-11-30T03:49:37.380Z",
   "lastDeployedAt": null,
   "lastDeployedRunId": null,
   "lastPublishedDataAt": null,
