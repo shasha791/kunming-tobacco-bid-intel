@@ -5,17 +5,17 @@
   "deployed": true,
   "executionEnv": "github-actions",
   "noExternalSend": true,
-  "runId": "46612661903",
+  "runId": "46633055175",
   "trigger": "定时",
-  "triggeredSchedule": "35 19 * * *",
+  "triggeredSchedule": "35 22 * * *",
   "plannedBeijing": {
     "primary": "03:35",
     "fallback": "06:35"
   },
-  "startedAt": "2026-12-01T09:03:13.153Z",
-  "finishedAt": "2026-12-01T09:14:58.475Z",
-  "startedBeijing": "2026年12月1日 17:03",
-  "finishedBeijing": "2026年12月1日 17:14",
+  "startedAt": "2026-12-01T11:05:38.677Z",
+  "finishedAt": "2026-12-01T11:17:26.279Z",
+  "startedBeijing": "2026年12月1日 19:05",
+  "finishedBeijing": "2026年12月1日 19:17",
   "nextScheduled": {
     "iso": "2026-12-01T19:35:00.000Z",
     "beijing": "2026年12月2日 03:35",
@@ -81,7 +81,7 @@
         "inserted": 0,
         "updated": 0,
         "duplicate": 15,
-        "mergedSources": 1
+        "mergedSources": 0
       }
     },
     {
@@ -109,17 +109,17 @@
       "status": "成功且有结果",
       "count": 5,
       "error": "",
-      "candidateCount": 14245,
+      "candidateCount": 14281,
       "filteredCount": 5,
       "stats": {
-        "indexRows": 14245,
+        "indexRows": 14281,
         "indexFiltered": 5,
         "categoryPages": 0,
         "listRows": 0,
         "detailAttempts": 5,
         "bodyExtracted": 5,
         "failedCategories": [],
-        "candidateCount": 14245,
+        "candidateCount": 14281,
         "filteredCount": 5
       },
       "db": {
@@ -157,19 +157,23 @@
     {
       "sourceId": "chinabidding",
       "sourceName": "采购与招标网",
-      "status": "成功但零结果",
-      "count": 0,
-      "error": "移动端列表当前扫描范围内未命中关键词；该站无关键词检索接口，逐页扫描覆盖有限，非'平台无公告'。",
+      "status": "成功且有结果",
+      "count": 1,
+      "error": "",
       "candidateCount": 400,
-      "filteredCount": 0,
+      "filteredCount": 1,
       "stats": {
         "pages": 20,
         "listRows": 400,
-        "detailAttempts": 0,
-        "failedChannels": [],
-        "coverageNote": "移动端列表当前扫描范围内未命中关键词；该站无关键词检索接口，逐页扫描覆盖有限，非'平台无公告'。"
+        "detailAttempts": 1,
+        "failedChannels": []
       },
-      "db": null
+      "db": {
+        "inserted": 1,
+        "updated": 0,
+        "duplicate": 0,
+        "mergedSources": 0
+      }
     },
     {
       "sourceId": "cgjy-curated",
@@ -188,24 +192,24 @@
         "inserted": 0,
         "updated": 0,
         "duplicate": 15,
-        "mergedSources": 1
+        "mergedSources": 0
       }
     }
   ],
   "sourceSummary": {
-    "success": 3,
-    "empty": 3,
+    "success": 4,
+    "empty": 2,
     "failed": 0
   },
   "counts": {
-    "fetched": 60,
+    "fetched": 61,
     "excluded": 23,
     "duplicate": 60,
-    "inserted": 0,
+    "inserted": 1,
     "updated": 0,
-    "mergedSources": 13,
-    "notices": 72,
-    "projects": 72,
+    "mergedSources": 12,
+    "notices": 73,
+    "projects": 73,
     "compactedRows": 45,
     "bySource": {
       "chengezhao": {
@@ -220,11 +224,17 @@
         "duplicate": 40,
         "mergedSources": 10
       },
+      "chinabidding": {
+        "inserted": 1,
+        "updated": 0,
+        "duplicate": 0,
+        "mergedSources": 0
+      },
       "cgjy": {
         "inserted": 0,
         "updated": 0,
         "duplicate": 15,
-        "mergedSources": 1
+        "mergedSources": 0
       }
     }
   },
@@ -233,8 +243,8 @@
   "buildResult": "success",
   "deployResult": "pending-deploy",
   "verifyResult": "not-verified",
-  "dataSavedAt": "2026-12-01T09:14:58.475Z",
-  "lastSuccessCollectedAt": "2026-12-01T09:14:58.475Z",
+  "dataSavedAt": "2026-12-01T11:17:26.279Z",
+  "lastSuccessCollectedAt": "2026-12-01T11:17:26.279Z",
   "lastDeployedAt": null,
   "lastDeployedRunId": null,
   "lastPublishedDataAt": null,
@@ -247,7 +257,7 @@
     "after": {
       "exists": true,
       "integrity": "ok",
-      "notices": 72
+      "notices": 73
     }
   },
   "initializedFirstRun": false,
