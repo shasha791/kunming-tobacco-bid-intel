@@ -5,17 +5,17 @@
   "deployed": true,
   "executionEnv": "github-actions",
   "noExternalSend": true,
-  "runId": "46558336409",
-  "trigger": "手动",
-  "triggeredSchedule": "",
+  "runId": "46612661903",
+  "trigger": "定时",
+  "triggeredSchedule": "35 19 * * *",
   "plannedBeijing": {
     "primary": "03:35",
     "fallback": "06:35"
   },
-  "startedAt": "2026-12-01T02:05:05.217Z",
-  "finishedAt": "2026-12-01T02:15:55.598Z",
-  "startedBeijing": "2026年12月1日 10:05",
-  "finishedBeijing": "2026年12月1日 10:15",
+  "startedAt": "2026-12-01T09:03:13.153Z",
+  "finishedAt": "2026-12-01T09:14:58.475Z",
+  "startedBeijing": "2026年12月1日 17:03",
+  "finishedBeijing": "2026年12月1日 17:14",
   "nextScheduled": {
     "iso": "2026-12-01T19:35:00.000Z",
     "beijing": "2026年12月2日 03:35",
@@ -78,10 +78,10 @@
         ]
       },
       "db": {
-        "inserted": 1,
+        "inserted": 0,
         "updated": 0,
-        "duplicate": 14,
-        "mergedSources": 0
+        "duplicate": 15,
+        "mergedSources": 1
       }
     },
     {
@@ -109,17 +109,17 @@
       "status": "成功且有结果",
       "count": 5,
       "error": "",
-      "candidateCount": 14187,
+      "candidateCount": 14245,
       "filteredCount": 5,
       "stats": {
-        "indexRows": 14187,
+        "indexRows": 14245,
         "indexFiltered": 5,
         "categoryPages": 0,
         "listRows": 0,
         "detailAttempts": 5,
         "bodyExtracted": 5,
         "failedCategories": [],
-        "candidateCount": 14187,
+        "candidateCount": 14245,
         "filteredCount": 5
       },
       "db": {
@@ -185,10 +185,10 @@
         "coverageNote": ""
       },
       "db": {
-        "inserted": 1,
+        "inserted": 0,
         "updated": 0,
-        "duplicate": 14,
-        "mergedSources": 0
+        "duplicate": 15,
+        "mergedSources": 1
       }
     }
   ],
@@ -200,13 +200,13 @@
   "counts": {
     "fetched": 60,
     "excluded": 23,
-    "duplicate": 59,
-    "inserted": 1,
+    "duplicate": 60,
+    "inserted": 0,
     "updated": 0,
-    "mergedSources": 12,
+    "mergedSources": 13,
     "notices": 72,
     "projects": 72,
-    "compactedRows": 44,
+    "compactedRows": 45,
     "bySource": {
       "chengezhao": {
         "inserted": 0,
@@ -221,10 +221,10 @@
         "mergedSources": 10
       },
       "cgjy": {
-        "inserted": 1,
+        "inserted": 0,
         "updated": 0,
-        "duplicate": 14,
-        "mergedSources": 0
+        "duplicate": 15,
+        "mergedSources": 1
       }
     }
   },
@@ -233,8 +233,8 @@
   "buildResult": "success",
   "deployResult": "pending-deploy",
   "verifyResult": "not-verified",
-  "dataSavedAt": "2026-12-01T02:15:55.598Z",
-  "lastSuccessCollectedAt": "2026-12-01T02:15:55.598Z",
+  "dataSavedAt": "2026-12-01T09:14:58.475Z",
+  "lastSuccessCollectedAt": "2026-12-01T09:14:58.475Z",
   "lastDeployedAt": null,
   "lastDeployedRunId": null,
   "lastPublishedDataAt": null,
@@ -242,7 +242,7 @@
     "before": {
       "exists": true,
       "integrity": "ok",
-      "notices": 71
+      "notices": 72
     },
     "after": {
       "exists": true,
