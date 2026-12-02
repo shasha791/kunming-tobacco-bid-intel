@@ -5,21 +5,21 @@
   "deployed": true,
   "executionEnv": "github-actions",
   "noExternalSend": true,
-  "runId": "46918438661",
+  "runId": "46934380006",
   "trigger": "定时",
-  "triggeredSchedule": "35 19 * * *",
+  "triggeredSchedule": "35 22 * * *",
   "plannedBeijing": {
     "primary": "03:35",
     "fallback": "06:35"
   },
-  "startedAt": "2026-12-02T15:45:39.911Z",
-  "finishedAt": "2026-12-02T15:54:43.285Z",
-  "startedBeijing": "2026年12月2日 23:45",
-  "finishedBeijing": "2026年12月2日 23:54",
+  "startedAt": "2026-12-02T17:43:53.322Z",
+  "finishedAt": "2026-12-02T17:55:15.959Z",
+  "startedBeijing": "2026年12月3日 01:43",
+  "finishedBeijing": "2026年12月3日 01:55",
   "nextScheduled": {
     "iso": "2026-12-02T19:35:00.000Z",
     "beijing": "2026年12月3日 03:35",
-    "label": "主任务 03:35（次日）"
+    "label": "主任务 03:35"
   },
   "sources": [
     {
@@ -148,10 +148,10 @@
         "failedKeywords": []
       },
       "db": {
-        "inserted": 1,
+        "inserted": 0,
         "updated": 0,
-        "duplicate": 39,
-        "mergedSources": 10
+        "duplicate": 40,
+        "mergedSources": 11
       }
     },
     {
@@ -160,11 +160,11 @@
       "status": "成功但零结果",
       "count": 0,
       "error": "移动端列表当前扫描范围内未命中关键词；该站无关键词检索接口，逐页扫描覆盖有限，非'平台无公告'。",
-      "candidateCount": 400,
+      "candidateCount": 0,
       "filteredCount": 0,
       "stats": {
-        "pages": 20,
-        "listRows": 400,
+        "pages": 2,
+        "listRows": 0,
         "detailAttempts": 0,
         "failedChannels": [],
         "coverageNote": "移动端列表当前扫描范围内未命中关键词；该站无关键词检索接口，逐页扫描覆盖有限，非'平台无公告'。"
@@ -200,13 +200,13 @@
   "counts": {
     "fetched": 60,
     "excluded": 23,
-    "duplicate": 59,
-    "inserted": 1,
+    "duplicate": 60,
+    "inserted": 0,
     "updated": 0,
-    "mergedSources": 12,
+    "mergedSources": 13,
     "notices": 74,
     "projects": 74,
-    "compactedRows": 45,
+    "compactedRows": 46,
     "bySource": {
       "chengezhao": {
         "inserted": 0,
@@ -215,10 +215,10 @@
         "mergedSources": 2
       },
       "cntcitc": {
-        "inserted": 1,
+        "inserted": 0,
         "updated": 0,
-        "duplicate": 39,
-        "mergedSources": 10
+        "duplicate": 40,
+        "mergedSources": 11
       },
       "cgjy": {
         "inserted": 0,
@@ -233,8 +233,8 @@
   "buildResult": "success",
   "deployResult": "pending-deploy",
   "verifyResult": "not-verified",
-  "dataSavedAt": "2026-12-02T15:54:43.285Z",
-  "lastSuccessCollectedAt": "2026-12-02T15:54:43.285Z",
+  "dataSavedAt": "2026-12-02T17:55:15.959Z",
+  "lastSuccessCollectedAt": "2026-12-02T17:55:15.959Z",
   "lastDeployedAt": null,
   "lastDeployedRunId": null,
   "lastPublishedDataAt": null,
@@ -242,7 +242,7 @@
     "before": {
       "exists": true,
       "integrity": "ok",
-      "notices": 73
+      "notices": 74
     },
     "after": {
       "exists": true,
