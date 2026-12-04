@@ -5,21 +5,21 @@
   "deployed": true,
   "executionEnv": "github-actions",
   "noExternalSend": true,
-  "runId": "47209558611",
+  "runId": "47322878693",
   "trigger": "定时",
   "triggeredSchedule": "35 22 * * *",
   "plannedBeijing": {
     "primary": "03:35",
     "fallback": "06:35"
   },
-  "startedAt": "2026-12-03T21:42:56.986Z",
-  "finishedAt": "2026-12-03T21:49:52.154Z",
-  "startedBeijing": "2026年12月4日 05:42",
-  "finishedBeijing": "2026年12月4日 05:49",
+  "startedAt": "2026-12-04T11:11:19.074Z",
+  "finishedAt": "2026-12-04T11:23:13.665Z",
+  "startedBeijing": "2026年12月4日 19:11",
+  "finishedBeijing": "2026年12月4日 19:23",
   "nextScheduled": {
-    "iso": "2026-12-03T22:35:00.000Z",
-    "beijing": "2026年12月4日 06:35",
-    "label": "兜底 06:35"
+    "iso": "2026-12-04T19:35:00.000Z",
+    "beijing": "2026年12月5日 03:35",
+    "label": "主任务 03:35（次日）"
   },
   "sources": [
     {
@@ -106,28 +106,24 @@
     {
       "sourceId": "chengezhao",
       "sourceName": "诚E招电子采购交易平台",
-      "status": "成功且有结果",
-      "count": 5,
-      "error": "",
-      "candidateCount": 14440,
-      "filteredCount": 5,
+      "status": "成功但零结果",
+      "count": 0,
+      "error": "公开索引与近期栏目分页均未命中烟草机械设备类公告；非'平台无公告'。",
+      "candidateCount": 384,
+      "filteredCount": 0,
       "stats": {
-        "indexRows": 14440,
-        "indexFiltered": 5,
-        "categoryPages": 0,
-        "listRows": 0,
-        "detailAttempts": 5,
-        "bodyExtracted": 5,
+        "indexRows": 0,
+        "indexFiltered": 0,
+        "categoryPages": 48,
+        "listRows": 384,
+        "detailAttempts": 0,
+        "bodyExtracted": 0,
         "failedCategories": [],
-        "candidateCount": 14440,
-        "filteredCount": 5
+        "coverageNote": "公开索引与近期栏目分页均未命中烟草机械设备类公告；非'平台无公告'。",
+        "candidateCount": 384,
+        "filteredCount": 0
       },
-      "db": {
-        "inserted": 0,
-        "updated": 0,
-        "duplicate": 5,
-        "mergedSources": 2
-      }
+      "db": null
     },
     {
       "sourceId": "cntcitc",
@@ -160,11 +156,11 @@
       "status": "成功但零结果",
       "count": 0,
       "error": "移动端列表当前扫描范围内未命中关键词；该站无关键词检索接口，逐页扫描覆盖有限，非'平台无公告'。",
-      "candidateCount": 0,
+      "candidateCount": 400,
       "filteredCount": 0,
       "stats": {
-        "pages": 2,
-        "listRows": 0,
+        "pages": 20,
+        "listRows": 400,
         "detailAttempts": 0,
         "failedChannels": [],
         "coverageNote": "移动端列表当前扫描范围内未命中关键词；该站无关键词检索接口，逐页扫描覆盖有限，非'平台无公告'。"
@@ -193,27 +189,21 @@
     }
   ],
   "sourceSummary": {
-    "success": 3,
-    "empty": 3,
+    "success": 2,
+    "empty": 4,
     "failed": 0
   },
   "counts": {
-    "fetched": 60,
+    "fetched": 55,
     "excluded": 23,
-    "duplicate": 60,
+    "duplicate": 55,
     "inserted": 0,
     "updated": 0,
-    "mergedSources": 12,
+    "mergedSources": 10,
     "notices": 74,
     "projects": 74,
-    "compactedRows": 46,
+    "compactedRows": 43,
     "bySource": {
-      "chengezhao": {
-        "inserted": 0,
-        "updated": 0,
-        "duplicate": 5,
-        "mergedSources": 2
-      },
       "cntcitc": {
         "inserted": 0,
         "updated": 0,
@@ -233,8 +223,8 @@
   "buildResult": "success",
   "deployResult": "pending-deploy",
   "verifyResult": "not-verified",
-  "dataSavedAt": "2026-12-03T21:49:52.154Z",
-  "lastSuccessCollectedAt": "2026-12-03T21:49:52.154Z",
+  "dataSavedAt": "2026-12-04T11:23:13.665Z",
+  "lastSuccessCollectedAt": "2026-12-04T11:23:13.665Z",
   "lastDeployedAt": null,
   "lastDeployedRunId": null,
   "lastPublishedDataAt": null,
