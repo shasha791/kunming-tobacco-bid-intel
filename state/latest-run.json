@@ -5,17 +5,17 @@
   "deployed": true,
   "executionEnv": "github-actions",
   "noExternalSend": true,
-  "runId": "48505638177",
+  "runId": "48527251780",
   "trigger": "定时",
-  "triggeredSchedule": "35 19 * * *",
+  "triggeredSchedule": "35 22 * * *",
   "plannedBeijing": {
     "primary": "03:35",
     "fallback": "06:35"
   },
-  "startedAt": "2026-12-10T08:33:01.772Z",
-  "finishedAt": "2026-12-10T08:45:02.155Z",
-  "startedBeijing": "2026年12月10日 16:33",
-  "finishedBeijing": "2026年12月10日 16:45",
+  "startedAt": "2026-12-10T10:39:30.484Z",
+  "finishedAt": "2026-12-10T10:50:21.319Z",
+  "startedBeijing": "2026年12月10日 18:39",
+  "finishedBeijing": "2026年12月10日 18:50",
   "nextScheduled": {
     "iso": "2026-12-10T19:35:00.000Z",
     "beijing": "2026年12月11日 03:35",
@@ -106,24 +106,28 @@
     {
       "sourceId": "chengezhao",
       "sourceName": "诚E招电子采购交易平台",
-      "status": "成功但零结果",
-      "count": 0,
-      "error": "公开索引与近期栏目分页均未命中烟草机械设备类公告；非'平台无公告'。",
-      "candidateCount": 384,
-      "filteredCount": 0,
+      "status": "成功且有结果",
+      "count": 5,
+      "error": "",
+      "candidateCount": 14633,
+      "filteredCount": 5,
       "stats": {
-        "indexRows": 0,
-        "indexFiltered": 0,
-        "categoryPages": 48,
-        "listRows": 384,
-        "detailAttempts": 0,
-        "bodyExtracted": 0,
+        "indexRows": 14633,
+        "indexFiltered": 5,
+        "categoryPages": 0,
+        "listRows": 0,
+        "detailAttempts": 5,
+        "bodyExtracted": 5,
         "failedCategories": [],
-        "coverageNote": "公开索引与近期栏目分页均未命中烟草机械设备类公告；非'平台无公告'。",
-        "candidateCount": 384,
-        "filteredCount": 0
+        "candidateCount": 14633,
+        "filteredCount": 5
       },
-      "db": null
+      "db": {
+        "inserted": 0,
+        "updated": 0,
+        "duplicate": 5,
+        "mergedSources": 2
+      }
     },
     {
       "sourceId": "cntcitc",
@@ -153,23 +157,19 @@
     {
       "sourceId": "chinabidding",
       "sourceName": "采购与招标网",
-      "status": "成功且有结果",
-      "count": 1,
-      "error": "",
+      "status": "成功但零结果",
+      "count": 0,
+      "error": "移动端列表当前扫描范围内未命中关键词；该站无关键词检索接口，逐页扫描覆盖有限，非'平台无公告'。",
       "candidateCount": 400,
-      "filteredCount": 1,
+      "filteredCount": 0,
       "stats": {
         "pages": 20,
         "listRows": 400,
-        "detailAttempts": 1,
-        "failedChannels": []
+        "detailAttempts": 0,
+        "failedChannels": [],
+        "coverageNote": "移动端列表当前扫描范围内未命中关键词；该站无关键词检索接口，逐页扫描覆盖有限，非'平台无公告'。"
       },
-      "db": {
-        "inserted": 1,
-        "updated": 0,
-        "duplicate": 0,
-        "mergedSources": 0
-      }
+      "db": null
     },
     {
       "sourceId": "cgjy-curated",
@@ -198,27 +198,27 @@
     "failed": 0
   },
   "counts": {
-    "fetched": 56,
+    "fetched": 60,
     "excluded": 23,
-    "duplicate": 55,
-    "inserted": 1,
+    "duplicate": 60,
+    "inserted": 0,
     "updated": 0,
-    "mergedSources": 10,
+    "mergedSources": 12,
     "notices": 75,
     "projects": 75,
-    "compactedRows": 43,
+    "compactedRows": 46,
     "bySource": {
+      "chengezhao": {
+        "inserted": 0,
+        "updated": 0,
+        "duplicate": 5,
+        "mergedSources": 2
+      },
       "cntcitc": {
         "inserted": 0,
         "updated": 0,
         "duplicate": 40,
         "mergedSources": 10
-      },
-      "chinabidding": {
-        "inserted": 1,
-        "updated": 0,
-        "duplicate": 0,
-        "mergedSources": 0
       },
       "cgjy": {
         "inserted": 0,
@@ -233,8 +233,8 @@
   "buildResult": "success",
   "deployResult": "pending-deploy",
   "verifyResult": "not-verified",
-  "dataSavedAt": "2026-12-10T08:45:02.155Z",
-  "lastSuccessCollectedAt": "2026-12-10T08:45:02.155Z",
+  "dataSavedAt": "2026-12-10T10:50:21.319Z",
+  "lastSuccessCollectedAt": "2026-12-10T10:50:21.319Z",
   "lastDeployedAt": null,
   "lastDeployedRunId": null,
   "lastPublishedDataAt": null,
@@ -242,7 +242,7 @@
     "before": {
       "exists": true,
       "integrity": "ok",
-      "notices": 74
+      "notices": 75
     },
     "after": {
       "exists": true,
