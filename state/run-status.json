@@ -5,20 +5,20 @@
   "deployed": true,
   "executionEnv": "github-actions",
   "noExternalSend": true,
-  "runId": "49094308503",
+  "runId": "49246855210",
   "trigger": "定时",
-  "triggeredSchedule": "35 22 * * *",
+  "triggeredSchedule": "35 19 * * *",
   "plannedBeijing": {
     "primary": "03:35",
     "fallback": "06:35"
   },
-  "startedAt": "2026-12-13T09:44:32.050Z",
-  "finishedAt": "2026-12-13T09:55:22.695Z",
-  "startedBeijing": "2026年12月13日 17:44",
-  "finishedBeijing": "2026年12月13日 17:55",
+  "startedAt": "2026-12-14T08:43:35.483Z",
+  "finishedAt": "2026-12-14T08:55:26.660Z",
+  "startedBeijing": "2026年12月14日 16:43",
+  "finishedBeijing": "2026年12月14日 16:55",
   "nextScheduled": {
-    "iso": "2026-12-13T19:35:00.000Z",
-    "beijing": "2026年12月14日 03:35",
+    "iso": "2026-12-14T19:35:00.000Z",
+    "beijing": "2026年12月15日 03:35",
     "label": "主任务 03:35（次日）"
   },
   "sources": [
@@ -107,25 +107,25 @@
       "sourceId": "chengezhao",
       "sourceName": "诚E招电子采购交易平台",
       "status": "成功且有结果",
-      "count": 5,
+      "count": 4,
       "error": "",
-      "candidateCount": 14595,
-      "filteredCount": 5,
+      "candidateCount": 14552,
+      "filteredCount": 4,
       "stats": {
-        "indexRows": 14595,
-        "indexFiltered": 5,
+        "indexRows": 14552,
+        "indexFiltered": 4,
         "categoryPages": 0,
         "listRows": 0,
-        "detailAttempts": 5,
-        "bodyExtracted": 5,
+        "detailAttempts": 4,
+        "bodyExtracted": 4,
         "failedCategories": [],
-        "candidateCount": 14595,
-        "filteredCount": 5
+        "candidateCount": 14552,
+        "filteredCount": 4
       },
       "db": {
         "inserted": 0,
         "updated": 0,
-        "duplicate": 5,
+        "duplicate": 4,
         "mergedSources": 2
       }
     },
@@ -198,9 +198,9 @@
     "failed": 0
   },
   "counts": {
-    "fetched": 60,
+    "fetched": 59,
     "excluded": 23,
-    "duplicate": 60,
+    "duplicate": 59,
     "inserted": 0,
     "updated": 0,
     "mergedSources": 12,
@@ -211,7 +211,7 @@
       "chengezhao": {
         "inserted": 0,
         "updated": 0,
-        "duplicate": 5,
+        "duplicate": 4,
         "mergedSources": 2
       },
       "cntcitc": {
@@ -233,8 +233,8 @@
   "buildResult": "success",
   "deployResult": "pending-deploy",
   "verifyResult": "not-verified",
-  "dataSavedAt": "2026-12-13T09:55:22.695Z",
-  "lastSuccessCollectedAt": "2026-12-13T09:55:22.695Z",
+  "dataSavedAt": "2026-12-14T08:55:26.660Z",
+  "lastSuccessCollectedAt": "2026-12-14T08:55:26.660Z",
   "lastDeployedAt": null,
   "lastDeployedRunId": null,
   "lastPublishedDataAt": null,
