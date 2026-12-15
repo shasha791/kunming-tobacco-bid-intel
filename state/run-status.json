@@ -5,21 +5,21 @@
   "deployed": true,
   "executionEnv": "github-actions",
   "noExternalSend": true,
-  "runId": "49567261714",
+  "runId": "49585474851",
   "trigger": "定时",
-  "triggeredSchedule": "35 19 * * *",
+  "triggeredSchedule": "35 22 * * *",
   "plannedBeijing": {
     "primary": "03:35",
     "fallback": "06:35"
   },
-  "startedAt": "2026-12-15T14:47:22.143Z",
-  "finishedAt": "2026-12-15T14:58:01.138Z",
-  "startedBeijing": "2026年12月15日 22:47",
-  "finishedBeijing": "2026年12月15日 22:58",
+  "startedAt": "2026-12-15T16:09:55.382Z",
+  "finishedAt": "2026-12-15T16:18:28.828Z",
+  "startedBeijing": "2026年12月16日 00:09",
+  "finishedBeijing": "2026年12月16日 00:18",
   "nextScheduled": {
     "iso": "2026-12-15T19:35:00.000Z",
     "beijing": "2026年12月16日 03:35",
-    "label": "主任务 03:35（次日）"
+    "label": "主任务 03:35"
   },
   "sources": [
     {
@@ -109,24 +109,24 @@
       "status": "成功且有结果",
       "count": 5,
       "error": "",
-      "candidateCount": 14673,
+      "candidateCount": 14679,
       "filteredCount": 5,
       "stats": {
-        "indexRows": 14673,
+        "indexRows": 14679,
         "indexFiltered": 5,
         "categoryPages": 0,
         "listRows": 0,
         "detailAttempts": 5,
         "bodyExtracted": 5,
         "failedCategories": [],
-        "candidateCount": 14673,
+        "candidateCount": 14679,
         "filteredCount": 5
       },
       "db": {
-        "inserted": 1,
+        "inserted": 0,
         "updated": 0,
-        "duplicate": 4,
-        "mergedSources": 0
+        "duplicate": 5,
+        "mergedSources": 1
       }
     },
     {
@@ -160,11 +160,11 @@
       "status": "成功但零结果",
       "count": 0,
       "error": "移动端列表当前扫描范围内未命中关键词；该站无关键词检索接口，逐页扫描覆盖有限，非'平台无公告'。",
-      "candidateCount": 400,
+      "candidateCount": 0,
       "filteredCount": 0,
       "stats": {
-        "pages": 20,
-        "listRows": 400,
+        "pages": 2,
+        "listRows": 0,
         "detailAttempts": 0,
         "failedChannels": [],
         "coverageNote": "移动端列表当前扫描范围内未命中关键词；该站无关键词检索接口，逐页扫描覆盖有限，非'平台无公告'。"
@@ -200,19 +200,19 @@
   "counts": {
     "fetched": 60,
     "excluded": 23,
-    "duplicate": 59,
-    "inserted": 1,
+    "duplicate": 60,
+    "inserted": 0,
     "updated": 0,
-    "mergedSources": 10,
+    "mergedSources": 11,
     "notices": 76,
     "projects": 76,
-    "compactedRows": 46,
+    "compactedRows": 47,
     "bySource": {
       "chengezhao": {
-        "inserted": 1,
+        "inserted": 0,
         "updated": 0,
-        "duplicate": 4,
-        "mergedSources": 0
+        "duplicate": 5,
+        "mergedSources": 1
       },
       "cntcitc": {
         "inserted": 0,
@@ -233,8 +233,8 @@
   "buildResult": "success",
   "deployResult": "pending-deploy",
   "verifyResult": "not-verified",
-  "dataSavedAt": "2026-12-15T14:58:01.138Z",
-  "lastSuccessCollectedAt": "2026-12-15T14:58:01.138Z",
+  "dataSavedAt": "2026-12-15T16:18:28.828Z",
+  "lastSuccessCollectedAt": "2026-12-15T16:18:28.828Z",
   "lastDeployedAt": null,
   "lastDeployedRunId": null,
   "lastPublishedDataAt": null,
@@ -242,7 +242,7 @@
     "before": {
       "exists": true,
       "integrity": "ok",
-      "notices": 75
+      "notices": 76
     },
     "after": {
       "exists": true,
