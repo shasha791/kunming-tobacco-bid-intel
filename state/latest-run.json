@@ -5,20 +5,20 @@
   "deployed": true,
   "executionEnv": "github-actions",
   "noExternalSend": true,
-  "runId": "52040075988",
+  "runId": "52186095379",
   "trigger": "定时",
-  "triggeredSchedule": "35 22 * * *",
+  "triggeredSchedule": "35 19 * * *",
   "plannedBeijing": {
     "primary": "03:35",
     "fallback": "06:35"
   },
-  "startedAt": "2026-12-27T01:47:13.897Z",
-  "finishedAt": "2026-12-27T02:00:19.031Z",
-  "startedBeijing": "2026年12月27日 09:47",
-  "finishedBeijing": "2026年12月27日 10:00",
+  "startedAt": "2026-12-27T23:10:41.061Z",
+  "finishedAt": "2026-12-27T23:20:02.896Z",
+  "startedBeijing": "2026年12月28日 07:10",
+  "finishedBeijing": "2026年12月28日 07:20",
   "nextScheduled": {
-    "iso": "2026-12-27T19:35:00.000Z",
-    "beijing": "2026年12月28日 03:35",
+    "iso": "2026-12-28T19:35:00.000Z",
+    "beijing": "2026年12月29日 03:35",
     "label": "主任务 03:35（次日）"
   },
   "sources": [
@@ -106,24 +106,28 @@
     {
       "sourceId": "chengezhao",
       "sourceName": "诚E招电子采购交易平台",
-      "status": "成功但零结果",
-      "count": 0,
-      "error": "公开索引与近期栏目分页均未命中烟草机械设备类公告；非'平台无公告'。",
-      "candidateCount": 384,
-      "filteredCount": 0,
+      "status": "成功且有结果",
+      "count": 5,
+      "error": "",
+      "candidateCount": 15016,
+      "filteredCount": 5,
       "stats": {
-        "indexRows": 0,
-        "indexFiltered": 0,
-        "categoryPages": 48,
-        "listRows": 384,
-        "detailAttempts": 0,
-        "bodyExtracted": 0,
+        "indexRows": 15016,
+        "indexFiltered": 5,
+        "categoryPages": 0,
+        "listRows": 0,
+        "detailAttempts": 5,
+        "bodyExtracted": 5,
         "failedCategories": [],
-        "coverageNote": "公开索引与近期栏目分页均未命中烟草机械设备类公告；非'平台无公告'。",
-        "candidateCount": 384,
-        "filteredCount": 0
+        "candidateCount": 15016,
+        "filteredCount": 5
       },
-      "db": null
+      "db": {
+        "inserted": 0,
+        "updated": 0,
+        "duplicate": 5,
+        "mergedSources": 0
+      }
     },
     {
       "sourceId": "cntcitc",
@@ -189,21 +193,27 @@
     }
   ],
   "sourceSummary": {
-    "success": 2,
-    "empty": 4,
+    "success": 3,
+    "empty": 3,
     "failed": 0
   },
   "counts": {
-    "fetched": 55,
+    "fetched": 60,
     "excluded": 23,
-    "duplicate": 55,
+    "duplicate": 60,
     "inserted": 0,
     "updated": 0,
     "mergedSources": 10,
     "notices": 76,
     "projects": 76,
-    "compactedRows": 43,
+    "compactedRows": 47,
     "bySource": {
+      "chengezhao": {
+        "inserted": 0,
+        "updated": 0,
+        "duplicate": 5,
+        "mergedSources": 0
+      },
       "cntcitc": {
         "inserted": 0,
         "updated": 0,
@@ -223,8 +233,8 @@
   "buildResult": "success",
   "deployResult": "pending-deploy",
   "verifyResult": "not-verified",
-  "dataSavedAt": "2026-12-27T02:00:19.031Z",
-  "lastSuccessCollectedAt": "2026-12-27T02:00:19.031Z",
+  "dataSavedAt": "2026-12-27T23:20:02.896Z",
+  "lastSuccessCollectedAt": "2026-12-27T23:20:02.896Z",
   "lastDeployedAt": null,
   "lastDeployedRunId": null,
   "lastPublishedDataAt": null,
